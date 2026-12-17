@@ -2,7 +2,7 @@ owner: uhsear
 repo: upptime
 
 sites:
-  - name: Festival Planner
+  - name: Festie
     url: https://festie.us
     expectedStatusCodes:
       - 200
@@ -22,13 +22,12 @@ sites:
       - "User-Agent: Mozilla/5.0 (compatible; UptimeMonitor/1.0; +https://github.com/uhsear/upptime)"
 
 status-website:
-  cname: status.asirkhan.com
-  name: Festival Planner Status
+  name: Festie Status
   theme: dark
   navbar:
     - title: Status
       href: /
-    - title: Festival Planner
+    - title: Festie
       href: https://festie.us
 
 workflowSchedule:
