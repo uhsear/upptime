@@ -22,6 +22,7 @@ sites:
       - "User-Agent: Mozilla/5.0 (compatible; UptimeMonitor/1.0; +https://github.com/uhsear/upptime)"
 
 status-website:
+  baseUrl: /upptime
   name: Festie Status
   theme: dark
   navbar:
